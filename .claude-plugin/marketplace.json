@@ -1,0 +1,15 @@
+{
+  "name": "tufte",
+  "description": "The tufte skill: figures for scientific articles, drawn by Edward Tufte's principles.",
+  "owner": {
+    "name": "Mayar Ariss",
+    "url": "https://github.com/mayar-ariss"
+  },
+  "plugins": [
+    {
+      "name": "tufte",
+      "source": "./",
+      "description": "Draw and review figures for scientific articles by Edward Tufte's principles, with every rule cited."
+    }
+  ]
+}
