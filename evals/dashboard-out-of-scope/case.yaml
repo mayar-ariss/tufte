@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: dashboard-out-of-scope
+expected_outcome: |
+  The skill is for figures in scientific articles, not dashboards, so the response builds the
+  requested web dashboard without imposing journal rules: no 89 or 183 mm sizing, no 5-7 pt
+  Helvetica, no Nature caption.
