@@ -1,0 +1,13 @@
+{
+  "name": "tufte",
+  "displayName": "Tufte",
+  "description": "Draw and review figures for scientific articles by Edward Tufte's principles, with the statistics literature on uncertainty and Nature's guidance on structure; every rule cited. matplotlib, seaborn, ggplot2 and plotnine.",
+  "author": {
+    "name": "Mayar Ariss",
+    "url": "https://github.com/mayar-ariss"
+  },
+  "homepage": "https://github.com/mayar-ariss/tufte",
+  "repository": "https://github.com/mayar-ariss/tufte",
+  "license": "MIT",
+  "keywords": ["scientific-figures", "data-visualization", "tufte", "matplotlib", "ggplot2", "journal-figures"]
+}
