@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: ggplot-direct-labels
+expected_outcome: |
+  The ggplot2 code labels each line directly at its end, in black, and removes the key
+  (legend.position = "none"), sets 7 pt Helvetica or Arial with a classic theme and no
+  gridlines, and saves at a Nature width in millimetres to a vector file with embedded fonts.
