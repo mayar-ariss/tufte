@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: review-figure-code
+expected_outcome: |
+  The review flags the jet color map, the gridlines, the title drawn on the figure, the
+  screen-size figsize and 12 pt type, and the dual y-axes, each with the skill's rule number
+  and a fix: a perceptually uniform map, no grid, the title in the caption, an 89 or 183 mm
+  width with 5-7 pt type, and two panels on a shared x-axis.
