@@ -138,6 +138,7 @@ Black, grays, a red accent with blue as its pair, and muted fields are Tufte's o
 | `scripts/check_contrast.py` | Checks the documented palette against the contrast minimums |
 | `scripts/check_code.py` | Runs every Python code block in `rules/matplotlib.md` and the example |
 | `_docs/` | The README figures and the script that draws them |
+| `evals/` | Test cases for the skill, one folder per case: a prompt, a description of a good answer, and graders |
 | `.claude-plugin/` | The plugin manifest and marketplace file for installing the skill as a Claude Code plugin |
 
 ## Contributing
@@ -148,6 +149,12 @@ Issues and pull requests are welcome. GitHub Actions runs both checks on every p
 - **Changed Python code in `rules/matplotlib.md` or `examples/`?** Run `python3 scripts/check_code.py`; it exits non-zero if any block fails.
 - **Changed the README figures?** Run `python3 _docs/generate_showcase.py`. It checks each caption's claims against the data; update the README caption if the data change.
 - **Changed a Nature requirement?** Quote Nature's current guide in `rules/journals.md` and update the date.
+
+### Evals
+
+`evals/` holds test cases, one folder per case: a prompt a user might send, a description of a good answer, and graders that check the final reply. The cases cover a request for a bar chart of means (redrawn as every observation with defined error bars), direct labels instead of a key in ggplot2, a review of a figure script, a request to make a plot "more insightful" (no invented reference lines) and a dashboard request (outside the skill's scope). Checks that can be stated as a pattern, such as a Nature width or `legend.position = "none"`, are regex graders, which are free and give the same answer every time; judgements go to a judge model that reads only the final reply. Each case also records whether the skill was invoked.
+
+Run the suite from the repository root with `claude plugin eval .`. It runs each case with and without the skill and reports the difference, so you can see what the skill adds. Runs and judge calls use your Claude credentials; `--max-cost-usd` sets a ceiling.
 
 The figures in `_docs/` were rendered with TeX Gyre Heros, a free metric clone of Helvetica; on a machine with Helvetica installed, the scripts use Helvetica.
 
