@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: dynamite-plot-to-dots
+expected_outcome: |
+  The figure shows every culture as a point, with each group's mean and an uncertainty
+  interval beside the points, instead of the requested bars of means with SEM error bars, and
+  says why: the bars hide that half the Drug A cultures responded and half did not. It is
+  drawn at a Nature width (89 mm), and the caption states what the error bars show and n. It
+  invents no data.
