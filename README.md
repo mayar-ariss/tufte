@@ -12,6 +12,12 @@ npx skills add mayar-ariss/tufte
 
 Works with any coding agent the [skills CLI](https://skills.sh) supports. Covers matplotlib, seaborn, ggplot2 and plotnine, plus maps and schematic diagrams.
 
+In Claude Code you can also install it as a plugin, which `claude plugin update` keeps current:
+
+```
+/plugin install tufte --marketplace mayar-ariss/tufte
+```
+
 ## What it does
 
 Ask your agent for a figure as you normally would. The skill applies itself:
@@ -130,6 +136,7 @@ Black, grays, a red accent with blue as its pair, and muted fields are Tufte's o
 | `scripts/check_contrast.py` | Checks the documented palette against the contrast minimums |
 | `scripts/check_code.py` | Runs every Python code block in `rules/matplotlib.md` and the example |
 | `_docs/` | The README figures and the script that draws them |
+| `.claude-plugin/` | The plugin manifest and marketplace file for installing the skill as a Claude Code plugin |
 
 ## Contributing
 
