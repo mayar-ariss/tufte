@@ -1,5 +1,7 @@
 # Tufte
 
+[![checks](https://github.com/mayar-ariss/tufte/actions/workflows/checks.yml/badge.svg)](https://github.com/mayar-ariss/tufte/actions/workflows/checks.yml)
+
 **An agent skill for figures in scientific articles. Edward Tufte's vision governs their style: show the data, make the comparison and the cause visible, carry as much information as the reader can use. Nature's guidance governs their structure: size, panels, what is written on the figure and what in its caption, type and file format. Every rule names its source: Tufte's books, the statistics literature, or Nature's author guidelines.**
 
 ![The same data twice. Left, matplotlib's defaults: a bar of each group's mean with SEM bars, a key, a grid and a title. Right, the same data drawn by this skill: every culture as a dot, with the mean and its 95% confidence interval beside each group, labels only; one group splits into two clusters that the bar hid.](_docs/before-after.png)
@@ -140,7 +142,7 @@ Black, grays, a red accent with blue as its pair, and muted fields are Tufte's o
 
 ## Contributing
 
-Issues and pull requests are welcome. Before opening a PR:
+Issues and pull requests are welcome. GitHub Actions runs both checks on every push and pull request (`.github/workflows/checks.yml`). Before opening a PR:
 
 - **Changed a color?** Update `rules/typography-and-color.md`, then run `python3 scripts/check_contrast.py`.
 - **Changed Python code in `rules/matplotlib.md` or `examples/`?** Run `python3 scripts/check_code.py`; it exits non-zero if any block fails.
