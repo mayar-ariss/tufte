@@ -122,7 +122,7 @@ Black, grays, a red accent with blue as its pair, and muted fields are Tufte's o
 
 | Path | What it holds |
 |---|---|
-| `SKILL.md` | The workflow and 25 rules in three parts — Tufte's principles (style), scientific evidence, Nature's structure — with chart types, quick references, anti-patterns, a checklist and the list of departures from Tufte. The agent always reads this. |
+| `SKILL.md` | The workflow and 25 rules in three parts — Tufte's principles (style), scientific evidence, Nature's structure — with chart types, a library quick reference, a checklist and the list of departures from Tufte. The agent always reads this. |
 | `rules/matplotlib.md` | Setup, layers, helpers (range frames with labeled ends, black direct labels, Nature panel letters, confidence intervals, quartile and paired plots, log axes), complete examples with Nature-style captions, export |
 | `rules/ggplot2-plotnine.md` | A journal theme, the same figures in ggplot2 and plotnine, patchwork panels, export with embedded fonts |
 | `rules/typography-and-color.md` | Helvetica or Arial at Nature's sizes, Tufte's palette (Okabe–Ito as the fallback), color maps, contrast on white |

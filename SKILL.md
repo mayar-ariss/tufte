@@ -300,20 +300,6 @@ These settings are this skill's defaults (convention), except where a cell names
 
 Avoid: dynamite plots, pie charts, 3D, dual axes; stacked bars and area charts except for cumulative totals (convention: small multiples compare better).
 
-## Nature quick reference
-
-| | Nature |
-|---|---|
-| Widths | 89 mm single, 183 mm double (120–136 mm for 1.5 columns); height ≤ 170 mm |
-| Typeface | Helvetica or Arial; black text |
-| Text size | 5–7 pt |
-| Panel letters | 8 pt bold, upright **a, b, c** |
-| On the figure | Labels only: axes, series names, panel letters, scale bars |
-| Caption | Brief title; each panel and its symbols; error bars, statistics, *n*; values and notes; < 300 words |
-| Main figures | Vector AI, EPS or PDF, editable text, fonts embedded |
-
-Quotes, sources and dates: `rules/journals.md`, which also keeps other journals' requirements for reference.
-
 ## Library quick reference
 
 | Library | Rule file | Essentials (apply even without reading the file) |
@@ -324,13 +310,7 @@ Quotes, sources and dates: `rules/journals.md`, which also keeps other journals'
 
 ## Anti-pattern detection
 
-When reviewing a figure or its code, check for:
-
-- **Against Tufte:** summaries without the data (→ show the observations); a comparison the reader must assemble across figures (→ side by side, same scale); the explanatory variable hidden in a key or panel order (→ on an axis); missing zeros or non-responders (→ include them); categories in alphabetical order (→ order by value or cause); unlabeled series (→ direct labels, in black); a key box (→ direct labels; symbols defined in the caption); a frame, grid, drop shadow, pattern or decorative icon (→ erase); every element the same weight (→ layer); a sparse figure that could carry more of the data (→ add detail); color over large areas or rainbow maps (→ gray first, light to dark); all-caps or rotated labels (→ upper-and-lower case, horizontal); pie, 3D or dual axes.
-- **Against the evidence:** dynamite plots; undefined error bars or *n*; statistics on two or three points; technical replicates as *n*; undefined asterisks; bars on a log axis.
-- **Against Nature's structure:** a figure drawn at screen size and scaled down; text outside 5–7 pt or sizes that vary across figures; a title, notes or values written inside the figure; colored text; series identified by color in the caption; a caption of 300 words or more, or one with methods; rasterized text or unembedded fonts.
-
-Per-library detection and fixes: `rules/anti-patterns.md`.
+When reviewing a figure or its code, check it against `rules/anti-patterns.md`: each common fault against Tufte, the evidence or Nature's structure, with the rule it breaks, its fix and per-library detection.
 
 ## Validation checklist
 

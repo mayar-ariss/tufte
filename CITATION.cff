@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this skill, please cite it as below."
+title: "Tufte: an agent skill for figures in scientific articles"
+type: software
+authors:
+  - family-names: Ariss
+    given-names: Mayar
+  - name: Caylent
+license: MIT
+version: "2.0.0"
+repository-code: "https://github.com/mayar-ariss/tufte"
+keywords:
+  - scientific figures
+  - data visualization
+  - Edward Tufte
+  - agent skills
+references:
+  - type: software
+    title: "tufte-data-viz"
+    authors:
+      - name: Caylent
+    repository-code: "https://github.com/caylent/tufte-data-viz"
